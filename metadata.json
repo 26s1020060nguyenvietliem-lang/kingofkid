@@ -1,0 +1,6 @@
+{
+  "name": "NỀN Studio — Thời Trang Tối Giản",
+  "description": "Cửa hàng thời trang tối giản đương đại với chất liệu tự nhiên, phom dáng kiến trúc và trải nghiệm mua sắm trực tuyến tinh gọn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
